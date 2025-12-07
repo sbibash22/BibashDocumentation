@@ -1,0 +1,452 @@
+{
+  "source_base_path": "C:/Users/Bibash Shrestha/Downloads/XML host",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BibashShrestha77466887.AppCanvasTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BibashShrestha77466887.AppCanvasTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BibashShrestha77466887.AppCanvasTests",
+      "Summary": "<p sourcefile=\"api/BibashShrestha77466887.AppCanvasTests.yml\" sourcestartlinenumber=\"1\">Unit tests for AppCanvas.\nTests canvas initialization, DryRun mode, and drawing operations.\nDeveloped by Bibash Shrestha - Student ID: 77466887</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BibashShrestha77466887.CircleCommandTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BibashShrestha77466887.CircleCommandTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BibashShrestha77466887.CircleCommandTests",
+      "Summary": "<p sourcefile=\"api/BibashShrestha77466887.CircleCommandTests.yml\" sourcestartlinenumber=\"1\">Unit tests for CircleCommand.\nTests radius validation and filled parameter handling.\nDeveloped by Bibash Shrestha - Student ID: 77466887</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BibashShrestha77466887.ClearCommandTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BibashShrestha77466887.ClearCommandTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BibashShrestha77466887.ClearCommandTests",
+      "Summary": "<p sourcefile=\"api/BibashShrestha77466887.ClearCommandTests.yml\" sourcestartlinenumber=\"1\">Unit tests for ClearCommand.\nVerifies canvas clearing and parameter validation.\nDeveloped by Bibash Shrestha - Student ID: 77466887</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BibashShrestha77466887.DrawToCommandTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BibashShrestha77466887.DrawToCommandTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BibashShrestha77466887.DrawToCommandTests",
+      "Summary": "<p sourcefile=\"api/BibashShrestha77466887.DrawToCommandTests.yml\" sourcestartlinenumber=\"1\">Unit tests for DrawToCommand.\nVerifies line drawing functionality and parameter handling.\nDeveloped by Bibash Shrestha - Student ID: 77466887</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BibashShrestha77466887.MockCanvas.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BibashShrestha77466887.MockCanvas.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BibashShrestha77466887.MockCanvas",
+      "Summary": "<p sourcefile=\"api/BibashShrestha77466887.MockCanvas.yml\" sourcestartlinenumber=\"1\">Mock implementation of ICanvas for unit testing.\nTracks all method calls without actually drawing.\nDeveloped by Bibash Shrestha - Student ID: 77466887</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BibashShrestha77466887.MoveToCommandTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BibashShrestha77466887.MoveToCommandTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BibashShrestha77466887.MoveToCommandTests",
+      "Summary": "<p sourcefile=\"api/BibashShrestha77466887.MoveToCommandTests.yml\" sourcestartlinenumber=\"1\">Unit tests for MoveToCommand.\nTests parameter validation, compilation, and execution.\nDeveloped by Bibash Shrestha - Student ID: 77466887</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BibashShrestha77466887.MultilineProgramTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BibashShrestha77466887.MultilineProgramTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BibashShrestha77466887.MultilineProgramTests",
+      "Summary": "<p sourcefile=\"api/BibashShrestha77466887.MultilineProgramTests.yml\" sourcestartlinenumber=\"1\">Unit tests for txtProgram multiline command execution.\nTests the RunFullProgram() method that processes multiple commands.\nDeveloped by Bibash Shrestha - Student ID: 77466887</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BibashShrestha77466887.PenCommandTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BibashShrestha77466887.PenCommandTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BibashShrestha77466887.PenCommandTests",
+      "Summary": "<p sourcefile=\"api/BibashShrestha77466887.PenCommandTests.yml\" sourcestartlinenumber=\"1\">Unit tests for PenCommand.\nTests RGB color validation (0-255 range).\nDeveloped by Bibash Shrestha - Student ID: 77466887</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BibashShrestha77466887.RectCommandTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BibashShrestha77466887.RectCommandTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BibashShrestha77466887.RectCommandTests",
+      "Summary": "<p sourcefile=\"api/BibashShrestha77466887.RectCommandTests.yml\" sourcestartlinenumber=\"1\">Unit tests for RectCommand.\nTests width/height validation and filled parameter.\nDeveloped by Bibash Shrestha - Student ID: 77466887</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BibashShrestha77466887.ResetCommandTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BibashShrestha77466887.ResetCommandTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BibashShrestha77466887.ResetCommandTests",
+      "Summary": "<p sourcefile=\"api/BibashShrestha77466887.ResetCommandTests.yml\" sourcestartlinenumber=\"1\">Unit tests for ResetCommand.\nVerifies pen position and color reset functionality.\nDeveloped by Bibash Shrestha - Student ID: 77466887</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BibashShrestha77466887.TextCommandTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BibashShrestha77466887.TextCommandTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BibashShrestha77466887.TextCommandTests",
+      "Summary": "<p sourcefile=\"api/BibashShrestha77466887.TextCommandTests.yml\" sourcestartlinenumber=\"1\">Unit tests for TextCommand.\nTests string handling, quoted strings, and whitespace.\nDeveloped by Bibash Shrestha - Student ID: 77466887</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BibashShrestha77466887.TriangleCommandTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BibashShrestha77466887.TriangleCommandTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BibashShrestha77466887.TriangleCommandTests",
+      "Summary": "<p sourcefile=\"api/BibashShrestha77466887.TriangleCommandTests.yml\" sourcestartlinenumber=\"1\">Unit tests for TriangleCommand.\nTests dimension validation and safety limits (max 199).\nDeveloped by Bibash Shrestha - Student ID: 77466887</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BibashShrestha77466887.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BibashShrestha77466887.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BibashShrestha77466887",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BibashShrestha77466887_Assignment.AppCanvas.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BibashShrestha77466887_Assignment.AppCanvas.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BibashShrestha77466887_Assignment.AppCanvas",
+      "Summary": "<p sourcefile=\"api/BibashShrestha77466887_Assignment.AppCanvas.yml\" sourcestartlinenumber=\"1\">A custom drawing canvas that works with the BOOSE interpreter.\nImplements the <xref href=\"BOOSE.ICanvas\" data-throw-if-not-resolved=\"false\"></xref> interface and draws directly onto a <xref href=\"System.Windows.Forms.PictureBox\" data-throw-if-not-resolved=\"false\"></xref>.\nFully tested and used in Bibash Shrestha's assignment (ID: 77466887).\nSupports <code>DryRun</code> mode for CHECK button validation without drawing.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BibashShrestha77466887_Assignment.CircleCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BibashShrestha77466887_Assignment.CircleCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BibashShrestha77466887_Assignment.CircleCommand",
+      "Summary": "<p sourcefile=\"api/BibashShrestha77466887_Assignment.CircleCommand.yml\" sourcestartlinenumber=\"1\">Executes the BOOSE <code>circle</code> command. Draws a circle centered at the current pen position\nwith the given radius. Optional <code>filled</code> keyword makes it solid\n(accepts filled/true/yes/1, case-insensitive).\nDeveloped by <strong>Bibash Shrestha - Student ID: 77466887</strong></p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BibashShrestha77466887_Assignment.ClearCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BibashShrestha77466887_Assignment.ClearCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BibashShrestha77466887_Assignment.ClearCommand",
+      "Summary": "<p sourcefile=\"api/BibashShrestha77466887_Assignment.ClearCommand.yml\" sourcestartlinenumber=\"1\">Executes the BOOSE <code>clear</code> command. Instantly clears the canvas and resets it\nto its original light-gray background. Accepts no parameters — a true fresh start.\nDeveloped by <strong>Bibash Shrestha - Student ID: 77466887</strong></p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BibashShrestha77466887_Assignment.DrawToCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BibashShrestha77466887_Assignment.DrawToCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BibashShrestha77466887_Assignment.DrawToCommand",
+      "Summary": "<p sourcefile=\"api/BibashShrestha77466887_Assignment.DrawToCommand.yml\" sourcestartlinenumber=\"1\">Executes the BOOSE 'drawto' command.\nDraws a line from the current pen position to the specified (x,y) coordinates\nand updates the current pen position.\nRequires exactly two integer parameters: x and y.\nDeveloped by <strong>Bibash Shrestha - Student ID: 77466887</strong></p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BibashShrestha77466887_Assignment.Form1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BibashShrestha77466887_Assignment.Form1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BibashShrestha77466887_Assignment.Form1",
+      "Summary": "<p sourcefile=\"api/BibashShrestha77466887_Assignment.Form1.yml\" sourcestartlinenumber=\"1\">Main form for the BOOSE Interpreter Application.\nAllows users to load, run, and interact with BOOSE drawing programs.\n<strong>Developed by Bibash Shrestha - Student ID: 77466887</strong></p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BibashShrestha77466887_Assignment.MoveToCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BibashShrestha77466887_Assignment.MoveToCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BibashShrestha77466887_Assignment.MoveToCommand",
+      "Summary": "<p sourcefile=\"api/BibashShrestha77466887_Assignment.MoveToCommand.yml\" sourcestartlinenumber=\"1\">Executes the BOOSE 'moveto' command.\nMoves the drawing pen to the specified (x,y) coordinates without drawing a line.\nRequires exactly two integer parameters: x and y.\nDeveloped by <strong>Bibash Shrestha - Student ID: 77466887</strong></p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BibashShrestha77466887_Assignment.MyCommandFactory.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BibashShrestha77466887_Assignment.MyCommandFactory.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BibashShrestha77466887_Assignment.MyCommandFactory",
+      "Summary": "<p sourcefile=\"api/BibashShrestha77466887_Assignment.MyCommandFactory.yml\" sourcestartlinenumber=\"1\">.\nEvery command needs access to the canvas — so we give it to them right here!\nDeveloped by <strong>Bibash Shrestha - Student ID: 77466887</strong></p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BibashShrestha77466887_Assignment.PenCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BibashShrestha77466887_Assignment.PenCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BibashShrestha77466887_Assignment.PenCommand",
+      "Summary": "<p sourcefile=\"api/BibashShrestha77466887_Assignment.PenCommand.yml\" sourcestartlinenumber=\"1\">Executes the BOOSE 'pen' command.\nChanges the drawing pen color using RGB values (0–255).\nRequires exactly three integer parameters: red, green, and blue.\nExample: pen 255,0,0  → red pen\nDeveloped by <strong>Bibash Shrestha - Student ID: 77466887</strong></p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BibashShrestha77466887_Assignment.RectCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BibashShrestha77466887_Assignment.RectCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BibashShrestha77466887_Assignment.RectCommand",
+      "Summary": "<p sourcefile=\"api/BibashShrestha77466887_Assignment.RectCommand.yml\" sourcestartlinenumber=\"1\">Executes the BOOSE 'rect' command.\nDraws a rectangle with top-left corner at the current pen position.\nSupports optional 'filled' parameter (e.g., rect 100 50 filled).\nDeveloped by <strong>Bibash Shrestha - Student ID: 77466887</strong></p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BibashShrestha77466887_Assignment.ResetCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BibashShrestha77466887_Assignment.ResetCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BibashShrestha77466887_Assignment.ResetCommand",
+      "Summary": "<p sourcefile=\"api/BibashShrestha77466887_Assignment.ResetCommand.yml\" sourcestartlinenumber=\"1\">Executes the BOOSE 'reset' command.\nResets the drawing pen to position (0,0) and restores the default black pen.\nDoes not accept any parameters.\nDeveloped by <strong>Bibash Shrestha - Student ID: 77466887</strong></p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BibashShrestha77466887_Assignment.TextCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BibashShrestha77466887_Assignment.TextCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BibashShrestha77466887_Assignment.TextCommand",
+      "Summary": "<p sourcefile=\"api/BibashShrestha77466887_Assignment.TextCommand.yml\" sourcestartlinenumber=\"1\">Executes the BOOSE 'text' command.\nDraws text at current pen position. Fully supports quoted strings with spaces.\nCORRECTLY handles: text &quot;Bibash Shrestha&quot; → prints full name\nAlso works: text Bibash → prints Bibash\nDeveloped by <strong>Bibash Shrestha - Student ID: 77466887</strong></p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BibashShrestha77466887_Assignment.TriangleCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BibashShrestha77466887_Assignment.TriangleCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BibashShrestha77466887_Assignment.TriangleCommand",
+      "Summary": "<p sourcefile=\"api/BibashShrestha77466887_Assignment.TriangleCommand.yml\" sourcestartlinenumber=\"1\">Executes the BOOSE 'tri' or 'triangle' command.\nDraws an upward-pointing triangle with base parallel to X-axis.\nTop-left corner is at current pen position.\nRequires exactly two positive integers: width and height (max 199).\nExample: tri 100 80\nDeveloped by <strong>Bibash Shrestha - Student ID: 77466887</strong></p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BibashShrestha77466887_Assignment.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BibashShrestha77466887_Assignment.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BibashShrestha77466887_Assignment",
+      "Summary": null
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/getting-started.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/getting-started.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/introduction.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/introduction.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "docs/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "docs/toc.html"
+        },
+        ".json": {
+          "relative_path": "docs/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}
